@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrador de Tareas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="contenedor">
+    <h1>Administrador de Tareas</h1>
+
+    <input type="text" id="tareaInput" placeholder="Escribe una tarea">
+
+    <select id="categoria">
+        <option value="">Selecciona categoría</option>
+        <option value="💼 Trabajo">Trabajo</option>
+        <option value="📚 Estudio">Estudio</option>
+        <option value="🏠 Personal">Personal</option>
+        <option value="🚨 Urgente">Urgente</option>
+        <option value="otra">Otra...</option>
+    </select>
+
+    <input type="text" id="otraCategoria" placeholder="Escribe otra categoría" style="display:none;">
+
+    <button id="agregarBtn">Agregar tarea</button>
+
+    <div id="error"></div>
+
+    <p>
+        <span id="completadas">0</span> de
+        <span id="total">0</span> tareas completadas
+    </p>
+
+    <ul id="listaTareas"></ul>
+
+    <button onclick="limpiarCompletadas()">Limpiar completadas</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
